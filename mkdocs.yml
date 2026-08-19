@@ -1,0 +1,56 @@
+site_name: ExecFunc Documentation
+site_description: Design documents and founding principles for the ExecFunc personal operations framework.
+repo_url: https://github.com/scipher888/execfunc
+repo_name: scipher888/execfunc
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tracking
+    - navigation.top
+    - navigation.sections
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.details
+
+nav:
+  - Home: README.md
+  - Architecture Index: ARCHITECTURE-INDEX.md
+  - Product Vision: PRODUCT-VISION.md
+  - Open Source Path: OPEN-SOURCE-PATH.md
+  - Interaction Model: INTERACTION-MODEL.md
+  - Designed for Obsolescence: DESIGNED-FOR-OBSOLESCENCE.md
+  - Decision Log: DECISION-LOG-2026-03-20.md
+  - Adversarial Review:
+      - Brief: reviews/ADVERSARIAL-REVIEW-BRIEF.md
+      - Results: reviews/ADVERSARIAL-REVIEW-RESULTS.md
+      - Review 1 (Codex): reviews/REVIEW-1-CODEX.md
+      - Review 2 (Codex): reviews/REVIEW-2-CODEX.md
+      - Review 3 (Consistency): reviews/REVIEW-3-CODEX-CONSISTENCY.md

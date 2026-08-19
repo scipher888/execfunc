@@ -1,0 +1,17 @@
+{
+  "name": "ExecFunc Docs",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "docs-server",
+      "command": ".venv/bin/mkdocs serve --dev-addr 0.0.0.0:8000",
+      "description": "Live-reloading MkDocs Material preview of the ExecFunc design docs on port 8000."
+    }
+  ],
+  "ports": [
+    {
+      "name": "docs",
+      "port": 8000
+    }
+  ]
+}
