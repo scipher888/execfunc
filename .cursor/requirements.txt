@@ -1,0 +1,3 @@
+# Documentation site toolchain for ExecFunc.
+# MkDocs + Material theme render the Markdown design docs into a browsable site.
+mkdocs-material==9.7.7

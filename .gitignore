@@ -13,6 +13,13 @@ Thumbs.db
 node_modules/
 package-lock.json
 
+# Python / docs toolchain
+.venv/
+__pycache__/
+
+# MkDocs build output
+site/
+
 # Runtime state
 prototype/tracking/
 *.json.bak
